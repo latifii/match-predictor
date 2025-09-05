@@ -44,7 +44,7 @@ export function Header() {
       <div className="container mx-auto px-4 py-3 flex items-center justify-between">
         {/* عنوان سایت */}
         <h1 className="text-lg font-bold">
-          <Link href="/">پیش‌بینی فوتبال</Link>
+          <Link href="/">پیش‌بین</Link>
         </h1>
 
         {/* Desktop actions */}
@@ -100,10 +100,16 @@ export function Header() {
                 >
                   <div className="flex flex-col gap-3">
                     <Link href={"/login"}>
-                      <Button block>ورود</Button>
+                      <Button block onClick={() => setOpenDrawer(false)}>
+                        ورود
+                      </Button>
                     </Link>
                     <Link href={"/register"}>
-                      <Button type="primary" block>
+                      <Button
+                        type="primary"
+                        block
+                        onClick={() => setOpenDrawer(false)}
+                      >
                         ثبت‌نام
                       </Button>
                     </Link>
