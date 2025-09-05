@@ -99,10 +99,14 @@ export function Header() {
                   open={openDrawer}
                 >
                   <div className="flex flex-col gap-3">
-                    <Button block>ورود</Button>
-                    <Button type="primary" block>
-                      ثبت‌نام
-                    </Button>
+                    <Link href={"/login"}>
+                      <Button block>ورود</Button>
+                    </Link>
+                    <Link href={"/register"}>
+                      <Button type="primary" block>
+                        ثبت‌نام
+                      </Button>
+                    </Link>
                   </div>
                 </Drawer>
               </>
